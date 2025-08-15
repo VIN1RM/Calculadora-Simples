@@ -22,7 +22,7 @@ class Calculadora:
             ('1', '2', '3', '-'), ('0', '.', '+', '='),
             ('C', '(', ')', '⌫')
         ]
-        cores = {"/": "#4F4F4F", "*": "#4F4F4F", "-": "#4F4F4F", "+": "#4F4F4F",
+        cores = {"/": "#CE1818", "*": "#4F4F4F", "-": "#4F4F4F", "+": "#4F4F4F",
                  "=": "#FF9500", "C": "#FF3B30", "⌫": "#FFCC00"}
 
         for i, linha in enumerate(botoes):
